@@ -36,7 +36,7 @@
         
 # Memory / RAM
    
-# reference-Object nad ram (kunal Explained this well can see chai & code as well)
+# reference-Object andd RAM (kunal Explained this well can see chai & code as well)
 
 # Object ka reference banta
 

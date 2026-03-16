@@ -1,10 +1,25 @@
-  Data Types
+  Data Types (Everything in py. is treated as object)
 
 
 # 1) Numeric Data Types
 
- # Python has three main numeric types.
 
+
+# ex:- x + y * z = value ??
+
+# but in production we dont use this  above method
+
+# prodcution level- (x+y)*z ---- parenthesis code alwyas resloves first 
+
+
+
+# and one  more thing - 40+2.23-42.23 ->high precision is prefered but in production data types equal
+
+# and 2(squuare) - 2**2 
+
+
+
+Python has three main numeric types:-
 
 # 1.1 Integer (int)
 
@@ -35,8 +50,6 @@
 # Example:
 
 # big_number = 999999999999999999999999999999
-
-
 
 
 # 1.2 Float (float)
@@ -72,7 +85,6 @@
 
 
 
-
 # 1.3 Complex Numbers (complex)
 
 # Used mostly in scientific computing.
@@ -96,7 +108,10 @@
 # print(x.real)
 # print(x.imag)
 
- ----------------------------------------------------------------------------------------
+
+# In python  -2 ** 100 - is very easily well excuted,but in other language its very difficuilt (no accurate value)
+
+-------------------------------------------------------------------------------------------------
 
                                  # 2. String (str)
 
@@ -200,6 +215,10 @@
 
 # ['Python', 'is', 'powerful']
 
+Strings - Slicing/dicing
+ 
+
+
 -------------------------------------------------------------------------------------------------
 
 #  Boolean (bool)
@@ -232,7 +251,7 @@
     
 -----------------------------------------------------------------------------------------
       
-#  List (list)
+#  List (list) - (ordered and mutable)
 
 # A list stores multiple items.
 
@@ -282,10 +301,10 @@
 # | Built-in   | Yes                       | No (needs modules) |
 
 
-# Example of mixed data types in a list:
+# Exampl]
+# print(data)e of mixed data types in a list:
 
-# data = [10, "Harsh", 3.14, True]
-# print(data)
+# data = [10, "Harsh", 3.14, True
 
 # Output:
 
@@ -326,8 +345,9 @@
 # print(fruits[1])
 
 # Output:
-
 # banana
+
+
 # 6. Key List Operations
 
 # Create list:
@@ -469,7 +489,7 @@
 
 # if user is None:
 #     print("No user logged in")
-    
+
 --------------------------------------------------------------------------------------------------   
     
 # 9. Type Checking
@@ -668,6 +688,7 @@
 # tuple
 # set
 # dict
+
 # 6️⃣ One Thing Missing in Your Notes
 
 # You should also learn frozenset.
@@ -684,43 +705,46 @@
 
 --------------------------------------------------------
 
-1️⃣ range() Type
+# 1️⃣ range() Type
 
-Used heavily in loops.
+# Used heavily in loops.
 
-Example:
+# Example:
 
-r = range(5)
-print(list(r))
+# r = range(5)
+# print(list(r))
 
-Output
+# Output
 
-[0,1,2,3,4]
-2️⃣ bytes and bytearray
+# [0,1,2,3,4]
 
-Used in networking and low-level programming.
+# 2️⃣ bytes and bytearray
 
-Example:
+# Used in networking and low-level programming.
 
-b = bytes([65,66,67])
-print(b)
+# Example:
 
-Output
+# b = bytes([65,66,67])
+# print(b)
 
-b'ABC'
+# Output
 
-Not required for beginners but good to know.
+# b'ABC'
 
-3️⃣ frozenset (you already mentioned)
+# Not required for beginners but good to know.
 
-Example:
+# 3️⃣ frozenset (you already mentioned)
 
-a = frozenset([1,2,3])
+# Example:
 
-Key point:
+# a = frozenset([1,2,3])
 
-set → mutable
-frozenset → immutable
+# Key point:
+
+# set → mutable
+# frozenset → immutable
+
+
 4️⃣ Python Type Hierarchy (Advanced)
 
 This is deeper but powerful.
@@ -749,6 +773,11 @@ object
 7️⃣ Real Python Developer Level Knowledge
 
 Once you understand data types, the next important topics are:
+  
+  functions
+  modules
+  classes
+  file
 
 1️⃣ Operators
 
@@ -778,3 +807,6 @@ arguments
 6️⃣ Modules and packages
 
 7️⃣ Exception handling
+
+
+ advance concepts from video-decorators,generators,Iterators,MetaProgramming

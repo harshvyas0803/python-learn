@@ -23,7 +23,6 @@ Greet(n)
 #Pyc -->compiled python (frozern binaries)
 
 
-
 # Python Virtual Machine (PVM):- (similar to V8 engine in Js)
 
 # --> Code loop to iterate byte code
@@ -34,3 +33,6 @@ Greet(n)
 # ByteCode is not machineCode (MachineCode = direct instruction to harddware(intel-Chip))
 # python specific interpretation 
 # Cpython(standard - implementation),jPython,IronPython,
+
+
+# python ke underthehood  compiler- C/C++ ---- python is a wrapper
