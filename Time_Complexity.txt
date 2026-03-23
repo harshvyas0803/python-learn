@@ -1,0 +1,12 @@
+| O(1)       | Constant     | Time does not change with input size -example return arr[0] wether array is 100 sized or 50|
+
+| O(log n)   | Logarithmic  | Input reduces by half each step  -Binary Search    |
+
+| O(n)       | Linear       | Work grows directly with input -Single for loop      |
+
+| O(n log n) | Linearithmic | Divide + process                     |
+
+| O(n²)      | Quadratic    | Nested loops                         |
+
+| O(2ⁿ)      | Exponential  | Try all possibilities                |
+| O(n!)      | Factorial    | Permutations                         |
