@@ -1,7 +1,5 @@
                                           Loops
-
-
-
+                                          
 
 # Loops allow a program to repeat a block of code multiple times automatically.
 
